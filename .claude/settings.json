@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/main.py *)",
+      "Bash(python scripts/macro_loader.py)",
+      "Bash(pip install -r requirements.txt)",
+      "Bash(python -m pytest scripts/tests/ *)"
+    ]
+  }
+}
